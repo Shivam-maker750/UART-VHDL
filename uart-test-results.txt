@@ -1,0 +1,26 @@
+GHDL 5.0.1 — verification results
+
+Accelerated 10 Mb/s, 100 MHz input clock:
+tb_uart.vhd:93:9:@1045ns:(report note): PASS: start, LSB-first data, stop and loopback 0x96
+tb_uart.vhd:95:9:@5085ns:(report note): PASS: 00, FF, A5 and 5A patterns
+tb_uart.vhd:100:13:@263645ns:(report note): PASS: all 256 byte values and sequential handshakes
+tb_uart.vhd:108:9:@264070ns:(report note): PASS: short false-start pulse rejected
+tb_uart.vhd:113:9:@265273ns:(report note): PASS: independent asynchronous RX frame
+tb_uart.vhd:119:9:@266476ns:(report note): PASS: invalid stop bit flagged, no valid byte
+tb_uart.vhd:123:9:@267679ns:(report note): PASS: receiver recovers after framing error
+tb_uart.vhd:132:9:@269025ns:(report note): PASS: reset during transmission and restart
+tb_uart.vhd:133:9:@269025ns:(report note): ALL UART TESTS PASSED at BAUD=10000000
+simulation finished @269025ns
+
+Default 115200 baud, 100 MHz input clock:
+tb_uart.vhd:93:9:@82555ns:(report note): PASS: start, LSB-first data, stop and loopback 0x96
+tb_uart.vhd:95:9:@429795ns:(report note): PASS: 00, FF, A5 and 5A patterns
+tb_uart.vhd:108:9:@466685ns:(report note): PASS: short false-start pulse rejected
+tb_uart.vhd:113:9:@570848ns:(report note): PASS: independent asynchronous RX frame
+tb_uart.vhd:119:9:@675011ns:(report note): PASS: invalid stop bit flagged, no valid byte
+tb_uart.vhd:123:9:@779174ns:(report note): PASS: receiver recovers after framing error
+tb_uart.vhd:132:9:@887775ns:(report note): PASS: reset during transmission and restart
+tb_uart.vhd:133:9:@887775ns:(report note): ALL UART TESTS PASSED at BAUD=115200
+simulation finished @887775ns
+
+Generic logic synthesis completed for uart_tx and uart_rx. ASYNC_REG hint ignored by GHDL synthesis; no FPGA-board implementation performed.
